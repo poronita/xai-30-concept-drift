@@ -1,0 +1,62 @@
+[
+  {
+    "month": 1,
+    "accuracy": 0.8313,
+    "max_ks_on_inputs": 0.0269
+  },
+  {
+    "month": 2,
+    "accuracy": 0.8473,
+    "max_ks_on_inputs": 0.0176
+  },
+  {
+    "month": 3,
+    "accuracy": 0.834,
+    "max_ks_on_inputs": 0.0273
+  },
+  {
+    "month": 4,
+    "accuracy": 0.8327,
+    "max_ks_on_inputs": 0.0249
+  },
+  {
+    "month": 5,
+    "accuracy": 0.842,
+    "max_ks_on_inputs": 0.0377
+  },
+  {
+    "month": 6,
+    "accuracy": 0.8067,
+    "max_ks_on_inputs": 0.0378
+  },
+  {
+    "month": 7,
+    "accuracy": 0.7507,
+    "max_ks_on_inputs": 0.0338
+  },
+  {
+    "month": 8,
+    "accuracy": 0.6927,
+    "max_ks_on_inputs": 0.0249
+  },
+  {
+    "month": 9,
+    "accuracy": 0.668,
+    "max_ks_on_inputs": 0.0511
+  },
+  {
+    "month": 10,
+    "accuracy": 0.55,
+    "max_ks_on_inputs": 0.0367
+  },
+  {
+    "month": 11,
+    "accuracy": 0.524,
+    "max_ks_on_inputs": 0.0336
+  },
+  {
+    "month": 12,
+    "accuracy": 0.5247,
+    "max_ks_on_inputs": 0.0431
+  }
+]
